@@ -22,7 +22,7 @@ Install at `~/.claude/skills/` to make available across all Claude Code projects
 
 ```bash
 cd ~/.claude/skills/
-git clone https://github.com/YOUR_USERNAME/session-documentation.git
+git clone https://github.com/josh-stephens/session-documentation.git
 ```
 
 ### Project-Level
@@ -33,7 +33,7 @@ Install in specific project's `.claude/skills/` directory:
 cd /path/to/your/project
 mkdir -p .claude/skills
 cd .claude/skills/
-git clone https://github.com/YOUR_USERNAME/session-documentation.git
+git clone https://github.com/josh-stephens/session-documentation.git
 ```
 
 ### Optional: Slash Command
@@ -43,7 +43,7 @@ Create the `/document-session` command for explicit invocation:
 ```bash
 mkdir -p ~/.claude/commands
 curl -o ~/.claude/commands/document-session.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/session-documentation/main/document-session.md
+  https://raw.githubusercontent.com/josh-stephens/session-documentation/main/document-session.md
 ```
 
 ### Optional: Update CLAUDE.md
